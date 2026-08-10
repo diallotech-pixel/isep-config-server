@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: isep-config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: file:///C:/isep-config-server/isep-config_server-repos
+          refresh-rate: 0
+          default-label: main
+
+server:
+  port: 8888
